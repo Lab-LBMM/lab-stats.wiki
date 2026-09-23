@@ -1,0 +1,1 @@
+# Estatísticas gerais de produtividade
